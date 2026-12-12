@@ -1,0 +1,408 @@
+/* ==========================================================================
+   AduNavMap Consolidated Stylesheet
+   Brand Colors: Adamson University Deep Navy & Gold
+   ========================================================================== */
+
+:root {
+  --adu-navy: #04387d;
+  --adu-navy-dark: #001f54;
+  --adu-navy-light: #0d4fa6;
+  --adu-gold: #f2b705;
+  --adu-gold-bright: #ffd13b;
+  --adu-gold-soft: rgba(242, 183, 5, 0.16);
+  --adu-surface: #f4f7fb;
+  --adu-white: #ffffff;
+  --adu-text: #1b2432;
+  --adu-muted: #5a667a;
+}
+
+/* Base & Overflow Prevention */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  background-color: var(--adu-surface);
+  color: var(--adu-text);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar-brand {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Brand Utility Classes */
+.bg-adu-navy {
+  background-color: var(--adu-navy) !important;
+}
+
+.bg-adu-navy-dark {
+  background-color: var(--adu-navy-dark) !important;
+}
+
+.bg-adu-gold {
+  background-color: var(--adu-gold) !important;
+}
+
+.bg-adu-gold-soft {
+  background-color: var(--adu-gold-soft) !important;
+}
+
+.bg-adu-surface {
+  background-color: var(--adu-surface) !important;
+}
+
+.text-adu-navy {
+  color: var(--adu-navy) !important;
+}
+
+.text-adu-gold {
+  color: var(--adu-gold) !important;
+}
+
+.text-white-75 {
+  color: rgba(255, 255, 255, 0.82) !important;
+}
+
+.fw-extrabold {
+  font-weight: 800;
+}
+
+/* Buttons */
+.btn-adu-navy {
+  background-color: var(--adu-navy);
+  border-color: var(--adu-navy);
+  color: var(--adu-white);
+}
+
+.btn-adu-navy:hover,
+.btn-adu-navy:focus {
+  background-color: var(--adu-navy-dark);
+  border-color: var(--adu-navy-dark);
+  color: var(--adu-white);
+}
+
+.btn-adu-gold {
+  background-color: var(--adu-gold);
+  border-color: var(--adu-gold);
+  color: var(--adu-navy-dark);
+}
+
+.btn-adu-gold:hover,
+.btn-adu-gold:focus {
+  background-color: var(--adu-gold-bright);
+  border-color: var(--adu-gold-bright);
+  color: var(--adu-navy-dark);
+}
+
+/* Top Utility Bar */
+.top-utility-bar {
+  background-color: var(--adu-navy-dark);
+  color: rgba(255, 255, 255, 0.88);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.utility-link {
+  color: var(--adu-gold-bright);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.utility-link:hover {
+  text-decoration: underline;
+}
+
+/* Sticky Navbar */
+.adu-navbar {
+  background-color: var(--adu-navy);
+  border-bottom: 3px solid var(--adu-gold);
+}
+
+.brand-logo-wrap {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--adu-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  padding: 2px;
+}
+
+.brand-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.brand-title {
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+  color: var(--adu-white);
+}
+
+.brand-subtitle {
+  font-size: 0.72rem;
+  color: var(--adu-gold-bright);
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.adu-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.adu-navbar .nav-link:hover {
+  color: var(--adu-white);
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.adu-navbar .nav-link.active {
+  color: var(--adu-navy-dark);
+  background-color: var(--adu-gold);
+}
+
+/* SPA View Switching */
+.app-view {
+  display: none;
+  animation: fadeInView 0.22s ease-out;
+}
+
+.app-view.active {
+  display: block;
+}
+
+@keyframes fadeInView {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, var(--adu-navy-dark) 0%, var(--adu-navy) 60%, var(--adu-navy-light) 100%);
+  position: relative;
+}
+
+.hero-preview-card {
+  border-top: 4px solid var(--adu-gold) !important;
+}
+
+.quick-building-btn {
+  text-align: left;
+  background-color: var(--adu-surface);
+  border: 1px solid #dde4ef;
+  color: var(--adu-navy);
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.65rem;
+  transition: all 0.18s ease;
+}
+
+.quick-building-btn:hover {
+  background-color: var(--adu-navy);
+  border-color: var(--adu-navy);
+  color: var(--adu-white);
+  transform: translateY(-1px);
+}
+
+/* Feature Cards & Icon Circles */
+.feature-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.75rem 1.5rem rgba(4, 56, 125, 0.1) !important;
+}
+
+.icon-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-circle-sm {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Interactive Map Viewer */
+.map-frame-wrapper {
+  width: 100%;
+  height: 560px;
+  background-color: #e9eff7;
+}
+
+.map-frame-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.map-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(244, 247, 251, 0.94);
+  z-index: 5;
+  transition: opacity 0.25s ease;
+}
+
+.map-overlay.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: var(--adu-gold);
+  display: inline-block;
+}
+
+.status-dot.ready {
+  background-color: #2ecc71;
+}
+
+/* Fullscreen / Expanded Map Mode */
+.map-card.is-expanded {
+  position: fixed;
+  inset: 0;
+  z-index: 1060;
+  border-radius: 0 !important;
+  display: flex;
+  flex-direction: column;
+}
+
+.map-card.is-expanded .map-frame-wrapper {
+  flex-grow: 1;
+  height: calc(100vh - 82px);
+}
+
+/* Campus Directory List */
+.directory-scroll {
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.directory-item {
+  cursor: pointer;
+  border-radius: 0.65rem !important;
+  margin-bottom: 0.35rem;
+  border: 1px solid transparent !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.directory-item:hover,
+.directory-item.selected {
+  background-color: var(--adu-surface);
+  border-color: var(--adu-gold) !important;
+}
+
+/* About Prose */
+.about-prose p {
+  font-size: 1.03rem;
+  line-height: 1.75;
+  color: var(--adu-text);
+  margin-bottom: 1.15rem;
+}
+
+/* User Guide Tabs & Media */
+.max-w-700 {
+  max-width: 700px;
+}
+
+#guideTab .nav-link {
+  color: var(--adu-navy);
+}
+
+#guideTab .nav-link.active {
+  background-color: var(--adu-navy);
+  color: var(--adu-white);
+}
+
+.guide-search-box {
+  max-width: 260px;
+}
+
+.guide-media-box {
+  height: 185px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0.75rem;
+}
+
+.guide-screenshot {
+  max-height: 160px;
+  width: auto;
+  object-fit: contain;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.guide-screenshot-sm {
+  max-height: 140px;
+  width: 100%;
+  object-fit: contain;
+}
+
+/* Footer */
+.adu-footer {
+  background-color: var(--adu-navy-dark);
+  border-top: 4px solid var(--adu-gold);
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.footer-link:hover {
+  color: var(--adu-gold-bright);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991.98px) {
+  .map-frame-wrapper {
+    height: 440px;
+  }
+
+  .directory-scroll {
+    max-height: 360px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .map-frame-wrapper {
+    height: 380px;
+  }
+
+  .guide-search-box {
+    max-width: 100%;
+  }
+}
